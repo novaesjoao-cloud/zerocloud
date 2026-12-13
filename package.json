@@ -1,0 +1,53 @@
+{
+  "author": "João Novaes",
+  "bugs": {
+    "url": "https://github.com/novaesjoao-cloud/zerocloud/issues"
+  },
+  "description": "Local-first framework: apps that keep working when your servers don't. Offline storage, sync on reconnect, deterministic conflict resolution — in minutes, not weeks.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "default": "./src/index.js",
+      "types": "./src/index.d.ts"
+    },
+    "./server": {
+      "default": "./src/server.js"
+    }
+  },
+  "files": [
+    "src",
+    "examples",
+    "docs",
+    "README.md",
+    "README.pt-BR.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/novaesjoao-cloud/zerocloud#readme",
+  "keywords": [
+    "local-first",
+    "offline-first",
+    "sync",
+    "crdt",
+    "hlc",
+    "offline",
+    "replication",
+    "pwa"
+  ],
+  "license": "MIT",
+  "main": "./src/index.js",
+  "name": "zerocloud",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/novaesjoao-cloud/zerocloud.git"
+  },
+  "scripts": {
+    "example": "node examples/todo.mjs",
+    "example:server": "node examples/server.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "version": "0.1.0"
+}
